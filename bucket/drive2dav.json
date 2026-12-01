@@ -1,0 +1,19 @@
+{
+    "version": "0.5.5",
+    "description": "A lightweight WebDAV server that supports multiple storages",
+    "homepage": "https://github.com/vscodev/drive2dav",
+    "license": "Proprietary",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/vscodev/drive2dav/releases/download/v0.5.5/drive2dav-windows-amd64.zip",
+            "hash": "45d1e4a500b4fac8efa59b8f8f8b15daa8fe5b45338bcb130b6d5822d4c40671"
+        },
+        "arm64": {
+            "url": "https://github.com/vscodev/drive2dav/releases/download/v0.5.5/drive2dav-windows-arm64.zip",
+            "hash": "2cd334f91d4431bdda317182b2c5ce9b5ac5ef3e07ade64486c5017bf4a22359"
+        }
+    },
+    "bin": [
+        "drive2dav.exe"
+    ]
+}
